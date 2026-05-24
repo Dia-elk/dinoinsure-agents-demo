@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+anthropic
+voyageai
+pymupdf
+numpy
+pydantic
+python-dotenv
+psycopg2-binary
+pgvector
+tenacity
